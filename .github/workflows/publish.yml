@@ -1,6 +1,7 @@
 name: publish-site
-# 仅手动触发：仓库内容已是最终版，自动解压会把后来的修改盖回去
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: write
@@ -11,11 +12,11 @@ jobs:
       - uses: actions/checkout@v4
       - name: Download site package
         run: |
-          curl -fL --retry 3 -o /tmp/site.zip https://aka.doubaocdn.com/s/28NRYDGwEm
+          curl -fL --retry 3 -o /tmp/site.zip https://aka.doubaocdn.com/s/8y7CruAg6A
           unzip -o /tmp/site.zip -d "$GITHUB_WORKSPACE"
       - name: Commit files
         run: |
           git config user.name "yuyu-bot"
           git config user.email "yuyu-bot@users.noreply.github.com"
           git add -A
-          if git diff --cached --quiet; then echo "nothing to commit"; else git commit -m "publish site [skip ci]"; git push; fi
+          if git diff --cached --quiet; then echo "nothing to commit"; else git commit -m "fix: 本机 file:// 回落 8788 [skip ci]"; git push; fi
