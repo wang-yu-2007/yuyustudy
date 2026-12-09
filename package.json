@@ -1,0 +1,14 @@
+{
+  "name": "yuyustudy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "鱼鱼优选 · 网课下单站（静态前端 + 天河查课/交单后端）",
+  "main": "api-server.js",
+  "scripts": {
+    "start": "node api-server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {}
+}

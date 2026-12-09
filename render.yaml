@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: yuyustudy-api
+    runtime: node
+    plan: free
+    buildCommand: npm install --omit=dev
+    startCommand: node api-server.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: CHAXUE_UID
+        sync: false
+      - key: CHAXUE_KEY
+        sync: false
+      - key: ADMIN_KEY
+        sync: false
+      - key: ALLOW_ORIGIN
+        sync: false
+      - key: NODE_VERSION
+        value: 20

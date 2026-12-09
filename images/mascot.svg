@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="宇予优选的吉祥物小鹿">
+  <defs>
+    <radialGradient id="body" cx="38%" cy="28%" r="78%">
+      <stop offset="0%" stop-color="#ffe9b8"/>
+      <stop offset="52%" stop-color="#ffc861"/>
+      <stop offset="100%" stop-color="#f79a2b"/>
+    </radialGradient>
+    <radialGradient id="ear" cx="35%" cy="30%" r="75%">
+      <stop offset="0%" stop-color="#ffdf9e"/>
+      <stop offset="100%" stop-color="#f09a25"/>
+    </radialGradient>
+    <radialGradient id="belly" cx="45%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#fff6e0"/>
+      <stop offset="100%" stop-color="#ffe6b8"/>
+    </radialGradient>
+    <radialGradient id="cap" cx="40%" cy="20%" r="80%">
+      <stop offset="0%" stop-color="#5eead4"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </radialGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#f0a12e" flood-opacity="0.32"/>
+    </filter>
+  </defs>
+
+  <!-- 身体 -->
+  <ellipse cx="100" cy="118" rx="66" ry="62" fill="url(#body)" filter="url(#soft)"/>
+  <!-- 耳朵 -->
+  <ellipse cx="56" cy="66" rx="17" ry="24" fill="url(#ear)" transform="rotate(-18 56 66)"/>
+  <ellipse cx="144" cy="66" rx="17" ry="24" fill="url(#ear)" transform="rotate(18 144 66)"/>
+  <!-- 肚子 -->
+  <ellipse cx="100" cy="138" rx="38" ry="34" fill="url(#belly)"/>
+  <!-- 学士帽 -->
+  <g transform="translate(100 52) rotate(-6)">
+    <rect x="-30" y="-2" width="60" height="16" rx="7" fill="url(#cap)"/>
+    <polygon points="0,-22 46,-4 0,14 -46,-4" fill="#22d3ee"/>
+    <polygon points="0,-22 46,-4 0,14 -46,-4" fill="none" stroke="#0891b2" stroke-width="1.2" opacity="0.5"/>
+    <path d="M40 -2 L44 16" stroke="#0e7490" stroke-width="3.2" stroke-linecap="round"/>
+    <circle cx="44" cy="20" r="5" fill="#fbbf24"/>
+  </g>
+  <!-- 眼睛 -->
+  <ellipse cx="76" cy="112" rx="13" ry="14.5" fill="#fff"/>
+  <ellipse cx="124" cy="112" rx="13" ry="14.5" fill="#fff"/>
+  <circle cx="78" cy="114" r="7.6" fill="#2b2118"/>
+  <circle cx="126" cy="114" r="7.6" fill="#2b2118"/>
+  <circle cx="80.6" cy="110.6" r="2.6" fill="#fff"/>
+  <circle cx="128.6" cy="110.6" r="2.6" fill="#fff"/>
+  <!-- 腮红 -->
+  <ellipse cx="58" cy="134" rx="10" ry="6" fill="#ff9d9d" opacity="0.5"/>
+  <ellipse cx="142" cy="134" rx="10" ry="6" fill="#ff9d9d" opacity="0.5"/>
+  <!-- 鼻子与嘴 -->
+  <ellipse cx="100" cy="130" rx="6.4" ry="4.8" fill="#8b5a2b"/>
+  <path d="M100 135 q -8 10 -15 3 M100 135 q 8 10 15 3" stroke="#8b5a2b" stroke-width="2.4"
+        fill="none" stroke-linecap="round"/>
+  <!-- 小手 -->
+  <ellipse cx="42" cy="140" rx="12" ry="9" fill="url(#ear)" transform="rotate(-22 42 140)"/>
+  <ellipse cx="158" cy="140" rx="12" ry="9" fill="url(#ear)" transform="rotate(22 158 140)"/>
+</svg>

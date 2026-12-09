@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#06b6d4">
+<meta name="format-detection" content="telephone=no">
+<title>鱼鱼优选 · 网课一站式下单</title>
+<link rel="icon" href="images/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="images/favicon-192.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="canonical" href="https://yuyustudy.dpdns.org/">
+<meta name="description" content="鱼鱼优选 · 网课一站式下单：学习通 / 知到 / U校园 / i国开 / 雨课堂等平台网课代看，填账号查课、勾选课程、按门计价，进度随时可查。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="鱼鱼优选">
+<meta property="og:title" content="鱼鱼优选 · 网课一站式下单">
+<meta property="og:description" content="平台直连查课 · 勾选计价 · 进度随时可查">
+<meta property="og:url" content="https://yuyustudy.dpdns.org/">
+<link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+<!-- ==================== 海面装饰层（大肥鱼主题） ==================== -->
+<div class="sea-bg" aria-hidden="true">
+  <svg class="sea-wave sea-wave-top" viewBox="0 0 1440 160" preserveAspectRatio="none">
+    <path d="M0,96 C160,48 320,140 480,104 C640,68 800,132 960,100 C1120,68 1280,132 1440,92 L1440,0 L0,0 Z" fill="#d6efff" opacity=".85"/>
+    <path d="M0,120 C180,86 340,150 520,118 C700,86 860,146 1040,116 C1200,90 1320,138 1440,110 L1440,0 L0,0 Z" fill="#e6f6ff" opacity=".9"/>
+  </svg>
+
+  <svg class="sea-wave sea-wave-bottom" viewBox="0 0 1440 180" preserveAspectRatio="none">
+    <path d="M0,60 C180,110 340,30 520,72 C700,114 860,44 1040,80 C1200,112 1320,60 1440,86 L1440,180 L0,180 Z" fill="#dff2ff" opacity=".9"/>
+    <path d="M0,104 C160,140 320,80 480,112 C640,144 800,96 960,120 C1120,144 1280,104 1440,124 L1440,180 L0,180 Z" fill="#cfeaff" opacity=".75"/>
+  </svg>
+
+  <span class="bubble" style="left:8%;  width:26px;height:26px;animation-duration:22s;animation-delay:0s"></span>
+  <span class="bubble" style="left:22%; width:14px;height:14px;animation-duration:17s;animation-delay:4s"></span>
+  <span class="bubble" style="left:46%; width:34px;height:34px;animation-duration:26s;animation-delay:8s"></span>
+  <span class="bubble" style="left:64%; width:18px;height:18px;animation-duration:19s;animation-delay:2s"></span>
+  <span class="bubble" style="left:81%; width:22px;height:22px;animation-duration:24s;animation-delay:11s"></span>
+  <span class="bubble" style="left:93%; width:12px;height:12px;animation-duration:16s;animation-delay:6s"></span>
+
+  <!-- 小鱼：头朝右（跟着游动方向），尾巴在左 -->
+  <svg class="sea-fish f1" viewBox="0 0 160 96">
+    <ellipse cx="92" cy="48" rx="46" ry="27" fill="currentColor"/>
+    <path d="M56 48 L20 26 L20 70 Z" fill="currentColor"/>
+    <path d="M96 68 q-14 14 -28 4" stroke="currentColor" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <circle cx="122" cy="37" r="3.8" fill="#ffffff" opacity=".92"/>
+    <path d="M126 55 q9 2 11 9" stroke="#ffffff" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"/>
+  </svg>
+  <svg class="sea-fish f2" viewBox="0 0 160 96">
+    <ellipse cx="92" cy="48" rx="46" ry="27" fill="currentColor"/>
+    <path d="M56 48 L20 26 L20 70 Z" fill="currentColor"/>
+    <circle cx="122" cy="37" r="3.8" fill="#ffffff" opacity=".92"/>
+  </svg>
+  <svg class="sea-fish f3" viewBox="0 0 160 96">
+    <ellipse cx="92" cy="48" rx="46" ry="27" fill="currentColor"/>
+    <path d="M56 48 L20 26 L20 70 Z" fill="currentColor"/>
+    <path d="M96 68 q-14 14 -28 4" stroke="currentColor" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <circle cx="122" cy="37" r="3.8" fill="#ffffff" opacity=".92"/>
+    <path d="M126 55 q9 2 11 9" stroke="#ffffff" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"/>
+  </svg>
+
+  <!-- 水下大鲸鱼剪影（背景水印）：同样头朝右、尾巴在左 -->
+  <svg class="sea-whale w1" viewBox="0 0 460 220" aria-hidden="true">
+    <g transform="translate(460,0) scale(-1,1)">
+      <path d="M28 116c0-38 62-66 136-66 48 0 88 13 114 33l74-48-12 56 12 54-74-42c-26 20-66 33-114 33-74 0-136-20-136-20z"
+            fill="currentColor"/>
+      <path d="M170 166c22 22 62 26 96 8" stroke="currentColor" stroke-width="14" fill="none" stroke-linecap="round"/>
+    </g>
+    <circle cx="404" cy="84" r="7" fill="#f4fbff"/>
+    <path d="M411 100c10 3 16 9 18 17" stroke="#f4fbff" stroke-width="5" fill="none" stroke-linecap="round" opacity=".8"/>
+    <path d="M398 42c-9-15-7-27 4-37" stroke="#f4fbff" stroke-width="6" fill="none" stroke-linecap="round" opacity=".65"/>
+  </svg>
+  <svg class="sea-whale w2" viewBox="0 0 460 220" aria-hidden="true">
+    <g transform="translate(460,0) scale(-1,1)">
+      <path d="M28 116c0-38 62-66 136-66 48 0 88 13 114 33l74-48-12 56 12 54-74-42c-26 20-66 33-114 33-74 0-136-20-136-20z"
+            fill="currentColor"/>
+    </g>
+    <circle cx="404" cy="84" r="7" fill="#f4fbff"/>
+  </svg>
+
+  <!-- 会动的鱼鱼：慢慢游过水面 -->
+  <img class="sea-chibi" src="images/chibi/heart.png" alt="">
+</div>
+
+<!-- ==================== 顶部导航 ==================== -->
+<header class="top-bar">
+  <div class="logo" role="button" tabindex="0" onclick="openAdminLogin(event)" onkeydown="if(event.key==='Enter')openAdminLogin(event)">
+    <div class="logo-icon"><img id="logoImg" src="images/chibi/avatar.png" alt="鱼鱼优选"></div>
+    <span id="siteName">鱼鱼优选</span>
+  </div>
+  <ul class="nav-links">
+    <li><a href="javascript:;" class="active" onclick="mobileTab('home');return false">首页</a></li>
+    <li><a href="javascript:;" onclick="openMyOrders();return false">我的订单</a></li>
+    <li><a href="javascript:;" onclick="openContact();return false">客户服务</a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="btn-icon" onclick="openNotice()" title="注意事项">📢</button>
+    <button class="btn-icon" onclick="openContact()" title="联系客服" style="position:relative">
+      💬<span class="admin-badge" id="adminBadge"></span>
+    </button>
+  </div>
+</header>
+
+<!-- ==================== 主布局 ==================== -->
+<div class="main-layout">
+
+  <aside class="sidebar">
+    <div class="side-card">
+      <h3>平台类目</h3>
+      <ul class="platform-list" id="platformList"></ul>
+    </div>
+
+    <div class="side-card side-help">
+      <h3>下单流程</h3>
+      <ol class="flow-list">
+        <li><b>填账号</b> 学校 + 账号 + 密码</li>
+        <li><b>查课</b> 拉取平台上的课程</li>
+        <li><b>勾选</b> 只勾要办理的课</li>
+        <li><b>支付</b> 按门计价，扫码完成</li>
+      </ol>
+      <button class="btn-apply" style="width:100%;margin-top:12px" onclick="openContact()">联系客服</button>
+      <img class="side-chibi" src="images/chibi/rice.png" alt="">
+    </div>
+
+    <div class="side-card" id="adminQuickCard" style="display:none">
+      <h3>管理员工具</h3>
+      <button class="btn-apply" style="width:100%;margin-bottom:8px" onclick="openAdminPanel()">商品管理面板</button>
+      <button class="btn-ghost" style="width:100%" onclick="adminLogout()">退出登录</button>
+    </div>
+  </aside>
+
+  <main class="content-area">
+    <div id="apiOfflineTip" style="display:none;margin:0 0 14px;padding:12px 14px;border-radius:12px;background:#fff7e6;border:1px solid #ffd591;color:#ad6800;font-size:0.88rem;line-height:1.7">
+      ⚠️ <b>查课 / 下单服务没连上</b>：先在 <code>yuyustudy</code> 文件夹里双击 <b>启动后端.bat</b>（会弹出黑色窗口，别关掉），再刷新本页。
+      服务地址：<span id="apiOfflineAddr">—</span>
+    </div>
+    <section class="hero">
+      <div class="hero-text">
+        <h1 id="heroTitle">鱼鱼优选 · 网课一站式下单</h1>
+        <p id="heroSub">平台直连查课 · 勾选计价 · 进度随时可查</p>
+      </div>
+      <div class="hero-mascot" aria-hidden="true">
+        <img src="images/chibi/heart.png" alt="">
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat"><b id="statProducts">0</b><span>在售好物</span></div>
+        <div class="hero-stat"><b id="statPlatforms">0</b><span>合作平台</span></div>
+      </div>
+    </section>
+
+    <div class="search-bar-wrap">
+      <div class="search-input-wrap">
+        <input type="text" id="searchInput" placeholder="搜索商品、品牌、关键词..." oninput="filterProducts()">
+        <span class="search-icon">🔍</span>
+      </div>
+      <button class="btn-primary" onclick="filterProducts()">搜索</button>
+    </div>
+
+    <div class="toolbar">
+      <span class="result-count" id="resultCount">共 0 件商品</span>
+      <div class="sort-options" id="sortOptions">
+        <button class="active" data-sort="default" onclick="setSort('default')">综合</button>
+        <button data-sort="sales" onclick="setSort('sales')">销量</button>
+        <button data-sort="price-asc" onclick="setSort('price-asc')">价格↑</button>
+        <button data-sort="price-desc" onclick="setSort('price-desc')">价格↓</button>
+      </div>
+    </div>
+
+    <div class="product-grid" id="productGrid"></div>
+
+    <div class="empty-state" id="emptyState" style="display:none">
+      <img class="empty-chibi" src="images/chibi/feed.png" alt="">
+      <p>没有找到符合条件的商品</p>
+      <p class="empty-sub">换个关键词或类目再试试吧</p>
+    </div>
+  </main>
+</div>
+
+<section class="perks">
+  <div class="perk">
+    <img src="images/chibi/feed.png" alt="">
+    <div><b>填账号就能查课</b><span>学校 / 账号 / 密码，一键拉出课程清单</span></div>
+  </div>
+  <div class="perk">
+    <img src="images/chibi/think.png" alt="">
+    <div><b>按门计价不打包</b><span>勾选几门就算几门，明码标价</span></div>
+  </div>
+  <div class="perk">
+    <img src="images/chibi/heart.png" alt="">
+    <div><b>进度随时能查</b><span>订单号在手，进度与售后都有据可查</span></div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <img class="footer-mascot" src="images/chibi/rice.png" alt="">
+  <p id="footerTitle">鱼鱼优选 · 陪你选好课</p>
+  <small id="footerSub">网课一站式下单 · 查课 / 进度 / 售后都在这里</small>
+  <small class="footer-links">
+    <a href="javascript:;" onclick="openNotice()">📢 注意事项</a>
+    <span>·</span>
+    <a href="javascript:;" onclick="openContact()">联系客服</a>
+  </small>
+</footer>
+
+<!-- 右下角悬浮客服 -->
+<button class="mascot-fab" id="contactFab" type="button" onclick="openContact()" aria-label="联系客服" title="联系客服">
+  <img src="images/chibi/avatar.png" alt="">
+  <span class="mascot-fab-dot"></span>
+</button>
+
+<!-- ==================== 下单页：查课 → 勾选 → 计价 → 支付 ==================== -->
+<div class="modal-overlay" id="orderPageOverlay" onclick="closeModal('orderPageOverlay', event)">
+  <div class="modal modal-lg" onclick="event.stopPropagation()">
+    <button class="modal-close" onclick="closeModal('orderPageOverlay')">✕</button>
+    <h2>商品下单</h2>
+    <p class="modal-sub" id="opFormTip">填写账号密码（学校名称选填）→ 点击「查课」→ 勾选需要办理的课程 → 提交支付</p>
+
+    <div class="op-product" id="opProductBox"></div>
+
+    <div class="op-detail" id="opDetailBox" style="display:none">
+      <div class="op-detail-head">
+        <span>📄 详情介绍</span>
+        <button class="op-detail-toggle" id="opDetailToggle" style="display:none" onclick="toggleOpDetail()">展开全文 ▾</button>
+      </div>
+      <div class="op-detail-body" id="opDetailBody"></div>
+    </div>
+
+    <div class="op-form-row" id="opFormRow">
+      <div class="form-group" style="margin:0" id="opSchoolGroup">
+        <label>学校名称 <span class="lbl-tip">（选填）</span></label>
+        <input type="text" id="opSchool" list="opSchoolList" placeholder="可留空，选择或输入学校名称" autocomplete="off">
+        <datalist id="opSchoolList"></datalist>
+      </div>
+      <div class="form-group" style="margin:0">
+        <label id="opAccountLabel">账号</label>
+        <input type="text" id="opAccount" placeholder="学号 / 手机号" oninput="updateOrderSummary()" autocomplete="off">
+      </div>
+      <div class="form-group" style="margin:0">
+        <label>密码</label>
+        <input type="password" id="opPassword" placeholder="登录密码" autocomplete="off" onkeydown="if(event.key==='Enter')queryCourses()">
+      </div>
+      <button class="btn-primary" id="opQueryBtn" style="padding:12px 18px;white-space:nowrap" onclick="queryCourses()">🔍 查课</button>
+    </div>
+    <p class="op-hint">密码仅用于本次查课与提交平台，不保存在本地浏览器</p>
+
+    <div class="op-remark" id="opRemarkBox" style="display:none">
+      <div class="op-remark-head">
+        <span>📝 备注选项 <em>（可选，可多选）</em></span>
+        <span class="rw-tag" id="opRemarkTag">未选</span>
+      </div>
+      <div class="op-remark-chips" id="opRemarkChips"></div>
+      <details class="op-config-wrap" id="opConfigWrap" style="display:none">
+        <summary>⚙️ 更多设置 <em>（可选，一般保持默认即可）</em></summary>
+        <div class="op-config" id="opConfigFields"></div>
+      </details>
+      <p class="op-remark-tip">选好后照常提交订单，建单成功会自动带上这些备注与设置。</p>
+    </div>
+
+    <div class="result-window">
+      <div class="rw-head">
+        <span class="rw-title"><span class="dot"></span>查课结果</span>
+        <span style="display:flex;align-items:center;gap:12px">
+          <label class="selall"><input type="checkbox" id="opSelectAll" onclick="toggleAllCourses(this.checked)"> 全选</label>
+          <span class="rw-tag" id="opCourseTag">等待查课</span>
+        </span>
+      </div>
+      <div class="rw-body" id="opCourseBox" style="max-height:270px">
+        <div class="rw-empty">
+          <div class="ico">📚</div>
+          <p>请先填写学校信息，然后点击「查课」</p>
+          <small>查课结果会显示在这里，可勾选需要办理的课程</small>
+        </div>
+      </div>
+    </div>
+
+    <div class="checkout-summary" style="margin-top:16px">
+      <div class="row"><span id="opAccountRowLabel">学校 / 账号</span><span id="opAccountSummary">—</span></div>
+      <div class="row"><span>已选课程</span><span id="opSelectedCount">0 门</span></div>
+      <div class="row" id="opRemarkRow" style="display:none"><span>备注 / 设置</span><span id="opRemarkSummary">—</span></div>
+      <div class="row"><span>单价</span><span id="opUnitPrice">¥0.00 / 门</span></div>
+      <div class="row total"><span>应付总额</span><span id="opTotal">¥0.00</span></div>
+    </div>
+
+    <button class="btn-block btn-confirm" id="opSubmitBtn" style="margin-top:14px" onclick="submitOrderPage()">提交订单并支付</button>
+    <p class="op-foot-tip">支付成功后，勾选的课程将自动提交到平台办理</p>
+  </div>
+</div>
+
+<!-- ==================== 确认订单 & 支付 ==================== -->
+<div class="modal-overlay" id="paymentModalOverlay" onclick="closeModal('paymentModalOverlay', event)">
+  <div class="modal modal-md" onclick="event.stopPropagation()">
+    <button class="modal-close" onclick="closeModal('paymentModalOverlay')">✕</button>
+    <h2>确认订单 &amp; 支付</h2>
+
+    <div class="checkout-summary">
+      <div class="row"><span>学校 / 账号</span><span id="checkoutAccount">—</span></div>
+      <div class="row"><span>课程门数</span><span id="checkoutCount">0</span></div>
+      <div class="row"><span>单价</span><span id="checkoutUnit">¥0.00 / 门</span></div>
+      <div class="row total"><span>应付总额</span><span id="checkoutTotal">¥0.00</span></div>
+    </div>
+
+    <h3 class="pay-title">支付方式</h3>
+    <div class="payment-methods" id="paymentMethods"></div>
+
+    <button class="btn-block btn-confirm" onclick="confirmPayment()">确认支付</button>
+    <p class="op-foot-tip">确认后弹出付款二维码，扫码即可完成支付</p>
+  </div>
+</div>
+
+<!-- ==================== 扫码支付 ==================== -->
+<div class="modal-overlay" id="payQrOverlay" onclick="closeModal('payQrOverlay', event)">
+  <div class="modal modal-sm" onclick="event.stopPropagation()">
+    <button class="modal-close" onclick="closeModal('payQrOverlay')">✕</button>
+    <h2>扫码支付</h2>
+
+    <p class="pay-qr-amount">¥<span id="payQrAmount">0.00</span></p>
+    <p class="pay-qr-note" id="payQrNote" style="display:none"></p>
+    <p class="pay-qr-tip" id="payQrTip">请打开<b>支付宝</b>「扫一扫」，扫描下方二维码付款</p>
+
+    <div class="pay-qr-box"><div id="payQrCanvas"></div></div>
+
+    <div class="pay-qr-status" id="payQrStatus">
+      <span class="pay-qr-dot"></span><span id="payQrStatusText">等待支付…</span>
+    </div>
+
+    <div class="pay-qr-actions">
+      <button class="pay-qr-btn" onclick="manualCheckPay()">我已完成支付</button>
+      <button class="pay-qr-btn" onclick="refreshPayQr()">刷新二维码</button>
+    </div>
+
+    <p class="pay-qr-fallback">扫码不方便？<a href="javascript:;" onclick="openPayFallback()">在浏览器中打开付款页</a></p>
+  </div>
+</div>
+
+<!-- ==================== 我的订单 ==================== -->
+<div class="modal-overlay" id="orderModalOverlay" onclick="closeModal('orderModalOverlay', event)">
+  <div class="modal modal-lg" onclick="event.stopPropagation()">
+    <button class="modal-close" onclick="closeModal('orderModalOverlay')">✕</button>
+    <h2>我的订单</h2>
+
+    <label class="query-label" for="wkAccountInput">账号（学号 / 手机号 / 订单号）</label>
+    <div class="query-row">
+      <div class="search-input-wrap">
+        <input type="text" id="wkAccountInput" placeholder="留空显示本机全部订单" onkeydown="if(event.key==='Enter')queryOrders()">
+        <span class="search-icon">🔍</span>
+      </div>
+      <button class="btn-primary" onclick="queryOrders()">查询进度</button>
+    </div>
+    <p class="query-hint">本机订单保存在浏览器本地，换设备 / 清缓存后不再显示</p>
+
+    <div class="result-window">
+      <div class="rw-head">
+        <span class="rw-title"><span class="dot"></span>查询结果</span>
+        <span class="rw-tag" id="rwTag">等待查询</span>
+      </div>
+      <div class="rw-body" id="wkResult">
+        <div class="rw-empty">
+          <div class="ico">🧾</div>
+          <p>输入账号，查看你的课程办理进度</p>
+          <small>结果来自本机订单记录</small>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== 客户服务 ==================== -->
+<div class="modal-overlay" id="contactModalOverlay" onclick="closeModal('contactModalOverlay', event)">
+  <div class="modal modal-sm" onclick="event.stopPropagation()">
+    <button class="modal-close" onclick="closeModal('contactModalOverlay')">✕</button>
+    <div class="modal-mascot"><img src="images/chibi/avatar.png" alt=""></div>
+    <h2>客户服务</h2>
+    <p class="mascot-hello">持续在线，有问题随时找我</p>
+    <p class="contact-desc" id="contactDesc">有问题随时找我，看到就回</p>
+    <div id="contactContent"></div>
+  </div>
+</div>
+
+<!-- ==================== 注意事项 ==================== -->
+<div class="modal-overlay" id="noticeModalOverlay" onclick="closeModal('noticeModalOverlay', event)">
+  <div class="modal modal-md" onclick="event.stopPropagation()">
+    <div class="notice-head">
+      <span class="notice-ico">📢</span>
+      <div style="min-width:0">
+        <h2 class="notice-title" id="noticeTitle">注意事项</h2>
+        <p class="notice-sub">请先阅读以下内容，点击「我已读」后开始选购</p>
+      </div>
+    </div>
+    <div class="notice-body" id="noticeContent"></div>
+    <button class="btn-block btn-confirm" style="margin-top:16px" onclick="readNotice()">✅ 我已读，开始选购</button>
+  </div>
+</div>
+
+<!-- ==================== 管理员登录 ==================== -->
+<div class="modal-overlay" id="adminLoginModalOverlay" onclick="closeModal('adminLoginModalOverlay', event)">
+  <div class="modal modal-sm" onclick="event.stopPropagation()">
+    <button class="modal-close" onclick="closeModal('adminLoginModalOverlay')">✕</button>
+    <div class="modal-mascot"><img src="images/chibi/avatar.png" alt=""></div>
+    <h2>管理员登录</h2>
+    <p class="mascot-hello">鱼鱼优选 · 后台管理</p>
+    <div class="form-group">
+      <label>管理员密码</label>
+      <input type="password" id="adminPassword" placeholder="请输入管理员密码" onkeydown="if(event.key==='Enter')adminLogin()">
+    </div>
+    <button class="btn-block btn-confirm" onclick="adminLogin()">登录</button>
+    <p class="op-foot-tip">密码在 js/data.js 的 adminPassword 里改；普通访客无需登录</p>
+  </div>
+</div>
+
+<!-- ==================== 管理员面板 ==================== -->
+<div class="modal-overlay" id="adminPanelOverlay" onclick="closeModal('adminPanelOverlay', event)">
+  <div class="modal modal-lg" onclick="event.stopPropagation()">
+    <button class="modal-close" onclick="closeModal('adminPanelOverlay')">✕</button>
+    <h2>📊 商品管理面板</h2>
+
+    <div class="admin-block">
+      <h3>➕ 新增 / 编辑商品 <span class="h3-tip">下单链接填这里</span></h3>
+      <input type="hidden" id="editProductId">
+      <div class="admin-form-grid">
+        <div class="form-group">
+          <label>商品名称</label>
+          <input type="text" id="prodName" placeholder="如：学习通 全包（含作业与考试）">
+        </div>
+        <div class="form-group">
+          <label>平台图标文字 <span class="lbl-tip">（1-4 个字）</span></label>
+          <input type="text" id="prodLogoText" placeholder="学习">
+        </div>
+        <div class="form-group" style="grid-column:1/-1">
+          <label>一句话介绍</label>
+          <textarea id="prodDesc" rows="2" placeholder="卡片副标题，简短一句"></textarea>
+        </div>
+        <div class="form-group" style="grid-column:1/-1">
+          <label>详情介绍 <span class="lbl-tip">（下单页完整展示，可多行）</span></label>
+          <textarea id="prodDetail" rows="5" placeholder="平台 / 内容 / 交付方式 / 注意事项…"></textarea>
+        </div>
+        <div class="form-group">
+          <label>所属平台</label>
+          <select id="prodCategory"></select>
+        </div>
+        <div class="form-group">
+          <label>登录方式</label>
+          <select id="prodLoginMode">
+            <option value="phone">手机号 + 密码（不需要学校）</option>
+            <option value="school">学校 + 账号 + 密码</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>现价 (¥ / 门)</label>
+          <input type="number" id="prodPrice" min="0" step="0.01" placeholder="1">
+        </div>
+        <div class="form-group">
+          <label>原价 (¥ / 门)</label>
+          <input type="number" id="prodOriginal" min="0" step="0.01" placeholder="2">
+        </div>
+        <div class="form-group">
+          <label>已售</label>
+          <input type="number" id="prodSales" min="0" step="1" placeholder="10000">
+        </div>
+        <div class="form-group">
+          <label>限量份数 <span class="lbl-tip">（0=不限量）</span></label>
+          <input type="number" id="prodStock" min="0" step="1" placeholder="288">
+        </div>
+        <div class="form-group">
+          <label>剩余份数</label>
+          <input type="number" id="prodStockLeft" min="0" step="1" placeholder="82">
+        </div>
+        <div class="form-group">
+          <label>角标 <span class="lbl-tip">（可留空）</span></label>
+          <input type="text" id="prodTag" placeholder="热销">
+        </div>
+        <div class="form-group" style="grid-column:1/-1">
+          <label>下单 / 付款链接 <span class="lbl-tip">（留空则走站内二维码）</span></label>
+          <input type="text" id="prodLink" placeholder="https://你的付款地址…">
+          <p class="field-tip">变量：<code>{account}</code> 账号、<code>{school}</code> 学校、<code>{qty}</code> 门数、<code>{amount}</code> 金额、<code>{orderid}</code> 订单号、<code>{courses}</code> 课程</p>
+        </div>
+        <div class="form-group" style="grid-column:1/-1">
+          <label>备注选项 <span class="lbl-tip">（英文逗号分隔）</span></label>
+          <input type="text" id="prodRemarks" placeholder="加急,包售后">
+        </div>
+      </div>
+      <div class="admin-btn-row">
+        <button class="btn-apply" onclick="saveProduct()">保存商品</button>
+        <button class="btn-ghost" onclick="resetProductForm()">清空 / 取消编辑</button>
+      </div>
+    </div>
+
+    <div class="admin-block">
+      <div class="admin-list-head">
+        <h3>📦 商品列表 <span class="h3-tip" id="adminCount">0 件</span></h3>
+        <div class="admin-btn-row" style="margin:0">
+          <button class="btn-mini" onclick="exportData()">⬇ 导出 JSON</button>
+          <button class="btn-mini" onclick="document.getElementById('importFile').click()">⬆ 导入 JSON</button>
+          <button class="btn-mini danger" onclick="resetAllData()">恢复默认</button>
+          <input type="file" id="importFile" accept=".json,application/json" style="display:none" onchange="importData(this)">
+        </div>
+      </div>
+      <div class="admin-batch-bar">
+        <label class="selall"><input type="checkbox" id="adminSelectAll" onclick="toggleAdminSelectAll(this.checked)"> 全选</label>
+        <span class="h3-tip">已选 <b id="adminSelectedCount">0</b> 件</span>
+        <button class="btn-mini" onclick="batchSetOff(false)">✅ 批量上架</button>
+        <button class="btn-mini" onclick="batchSetOff(true)">⏸ 批量下架</button>
+        <button class="btn-mini danger" onclick="batchDelete()">🗑 批量删除</button>
+      </div>
+      <div class="admin-table-wrap">
+        <table class="admin-table">
+          <thead>
+            <tr>
+              <th style="width:38px"></th><th style="width:40px">#</th><th>商品</th><th>平台</th><th>价格</th><th>状态</th><th>下单链接</th><th style="width:92px">操作</th>
+            </tr>
+          </thead>
+          <tbody id="adminTbody"></tbody>
+        </table>
+      </div>
+      <p class="field-tip" style="margin-top:10px">
+        改完点「导出 JSON」，把内容整段覆盖到 <code>js/data.js</code> 的 <code>PRODUCTS</code> 数组里，换浏览器也不会丢。
+      </p>
+    </div>
+
+    <div class="admin-block">
+      <h3>💰 订单与营收</h3>
+      <div class="stat-grid">
+        <div class="stat-box"><b id="statOrders">0</b><span>总订单</span></div>
+        <div class="stat-box"><b id="statRevenue">¥0</b><span>总营收</span></div>
+        <div class="stat-box"><b id="statToday">0</b><span>今日订单</span></div>
+        <div class="stat-box"><b id="statTodayRevenue">¥0</b><span>今日营收</span></div>
+      </div>
+      <div class="admin-btn-row" style="margin-top:0">
+        <button class="btn-mini" onclick="renderAdminOrders()">刷新</button>
+      </div>
+      <div id="adminOrderBox" class="ord-list" style="margin-top:10px"></div>
+    </div>
+
+    <div class="admin-block">
+      <h3>🏷 平台类目 <span class="h3-tip">（决定左侧栏目和卡片主色）</span></h3>
+      <div id="adminCatList" class="cat-edit-list"></div>
+      <div class="cat-add-row">
+        <input type="text" id="newCatLabel" placeholder="平台名称，如 学习通">
+        <input type="text" id="newCatColor" placeholder="#e11d48">
+        <button class="btn-mini" onclick="addCategory()">+ 添加</button>
+      </div>
+    </div>
+
+    <div class="admin-block">
+      <h3>📢 进站注意事项</h3>
+      <div class="form-group">
+        <label>弹窗标题</label>
+        <input type="text" id="adminNoticeTitle" placeholder="注意事项">
+      </div>
+      <div class="form-group" style="margin-top:10px">
+        <label>弹窗内容 <span class="lbl-tip">（一行一条）</span></label>
+        <textarea id="adminNoticeContent" rows="6" placeholder="1. 下单前请核对…"></textarea>
+      </div>
+      <label class="selall" style="margin:8px 0 12px">
+        <input type="checkbox" id="adminNoticeAuto"> 首次进站自动弹出
+      </label>
+      <div class="admin-btn-row" style="margin-top:0">
+        <button class="btn-apply" onclick="saveNotice()">保存注意事项</button>
+        <button class="btn-ghost" onclick="previewNotice()">预览</button>
+      </div>
+    </div>
+
+    <div class="admin-block">
+      <h3>📞 联系方式</h3>
+      <div class="form-group">
+        <label>简介文案</label>
+        <input type="text" id="adminContactDesc" placeholder="如：有问题随时找我，看到就回">
+      </div>
+      <div id="adminContactItems" class="contact-edit-list"></div>
+      <div class="admin-btn-row">
+        <button class="btn-mini" onclick="addContactItem()">+ 添加渠道</button>
+        <button class="btn-apply" onclick="saveContacts()">保存联系方式</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== Toast ==================== -->
+<div class="toast" id="toast"></div>
+
+<!-- ==================== 移动端底部导航 ==================== -->
+<nav class="mobile-tabbar">
+  <button class="mtab active" type="button" onclick="mobileTab('home')"><span class="mtab-ico">🏠</span><span>首页</span></button>
+  <button class="mtab" type="button" onclick="mobileTab('orders')"><span class="mtab-ico">📋</span><span>我的订单</span></button>
+  <button class="mtab" type="button" onclick="mobileTab('contact')"><span class="mtab-ico">📞</span><span>客服</span></button>
+  <button class="mtab" type="button" onclick="mobileTab('notice')"><span class="mtab-ico">📢</span><span>须知</span></button>
+</nav>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

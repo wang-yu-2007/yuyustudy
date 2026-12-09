@@ -1,0 +1,85 @@
+{
+  "_说明": "天河每个商品自带的高级选项（来自 getclass 的 config / remarks 字段），key 是天河 cid。改商品 cid 后可用 sync-platforms.js --write 或重新生成本文件。",
+  "96": {
+    "config": [
+      { "label": "时长(小时)", "required": false, "type": "input", "value": "duration" }
+    ]
+  },
+  "100": {
+    "config": [
+      { "label": "备注选项", "multiple": true, "option_items": [{ "label": "仅必修", "flag_id": 4 }, { "label": "不满分", "flag_id": 6 }, { "label": "跳过已作答", "flag_id": 11 }, { "label": "覆盖已作答", "flag_id": 12 }], "required": false, "type": "select", "value": "remark" },
+      { "label": "分数(分)", "required": false, "type": "input", "value": "score" },
+      { "label": "时长(小时)", "required": false, "type": "input", "value": "duration" },
+      { "label": "周期(天)", "required": false, "type": "input", "value": "period" }
+    ]
+  },
+  "105": {
+    "config": [
+      { "label": "备注选项", "multiple": true, "option_items": [{ "label": "仅必修", "flag_id": 4 }, { "label": "不满分", "flag_id": 6 }, { "label": "跳过已作答", "flag_id": 11 }, { "label": "覆盖已作答", "flag_id": 12 }], "required": false, "type": "select", "value": "remark" },
+      { "label": "分数(分)", "required": false, "type": "input", "value": "score" },
+      { "label": "时长(小时)", "required": false, "type": "input", "value": "duration" },
+      { "label": "周期(天)", "required": false, "type": "input", "value": "period" }
+    ]
+  },
+  "119": {
+    "config": [
+      { "label": "备注选项", "multiple": true, "option_items": [{ "label": "考试随机错1-4题", "flag_id": 20 }], "required": false, "type": "select", "value": "remark" }
+    ]
+  },
+  "121": {
+    "config": [
+      { "label": "备注选项", "multiple": true, "option_items": [{ "label": "5倍速快刷", "flag_id": 23 }, { "label": "10倍速快刷", "flag_id": 24 }, { "label": "20倍速快刷", "flag_id": 25 }], "required": false, "type": "select", "value": "remark" },
+      { "label": "分数(分)", "required": false, "type": "input", "value": "score" },
+      { "label": "时长(小时)", "required": false, "type": "input", "value": "duration" }
+    ]
+  },
+  "122": {
+    "config": [
+      { "label": "备注选项", "multiple": true, "option_items": [{ "label": "做主观考试", "flag_id": 21 }, { "label": "不做讨论", "flag_id": 22 }], "required": false, "type": "select", "value": "remark" }
+    ]
+  },
+  "124": {
+    "config": [
+      { "label": "备注选项", "multiple": true, "option_items": [{ "label": "5倍速快刷", "flag_id": 23 }, { "label": "10倍速快刷", "flag_id": 24 }, { "label": "20倍速快刷", "flag_id": 25 }], "required": false, "type": "select", "value": "remark" },
+      { "label": "分数(分)", "required": false, "type": "input", "value": "score" },
+      { "label": "时长(小时)", "required": false, "type": "input", "value": "duration" }
+    ]
+  },
+  "135": {
+    "config": [
+      { "label": "时长(分钟)", "required": false, "type": "input", "value": "duration" }
+    ]
+  },
+  "602": {
+    "config": [
+      { "label": "考试答题用时(min)", "value": "useTime", "type": "input-number" },
+      { "label": "作业答题用时(min)", "value": "workTime", "type": "input-number" },
+      { "label": "考试随机错几个题", "value": "error", "type": "input-pair" },
+      { "label": "考试码", "value": "code", "type": "input" },
+      { "label": "章节学习次数", "value": "studyCount", "type": "input-number" },
+      { "label": "视频观看时长(min)", "value": "videoTime", "type": "input-number" }
+    ],
+    "remarks": ["测验全部重新做一遍", "允许重做作业", "重考一次", "不要做作业", "仅保存不提交作业", "仅保存不提交考试", "仅刷视频不做测验", "不要考试", "不要讨论", "仅刷视频和测验其他都不做", "仅刷作业其他都不做", "仅刷视频其他都不做", "发表讨论50次", "无需观看在线直播", "先考试后刷课", "不要阅读", "不占分的阅读也要做", "把视频时长补满", "二倍速观看视频", "仅刷章节测验其他都不做", "夜间休息", "夜间不休息", "需要做知识图谱", "只做任务引擎其他都不做"]
+  },
+  "619": {
+    "config": [
+      { "label": "考试答题用时(min)", "value": "useTime", "type": "input-number" },
+      { "label": "考试随机错几个题", "value": "error", "type": "input-pair" },
+      { "label": "考试码", "value": "code", "type": "input" }
+    ],
+    "remarks": ["重考一次", "仅保存不提交考试"]
+  },
+  "2656": {
+    "config": [
+      { "label": "考试随机错几个题", "value": "error", "type": "input-pair" },
+      { "label": "考试答题用时(min)", "value": "useTime", "type": "input-number" }
+    ],
+    "remarks": ["不做考试", "允许重做低分作业", "不做互动分", "只做考试", "智慧树快一次性看完", "秒刷视频", "考试只保存答案不交卷", "不做作业", "智慧课程不做刷题练习"]
+  },
+  "-124": {
+    "config": [
+      { "label": "备注选项", "multiple": true, "option_items": [{ "label": "5倍速快刷", "flag_id": 23 }, { "label": "10倍速快刷", "flag_id": 24 }, { "label": "20倍速快刷", "flag_id": 25 }], "required": false, "type": "select", "value": "remark" },
+      { "label": "时长(小时)", "required": false, "type": "input", "value": "duration" }
+    ]
+  }
+}
