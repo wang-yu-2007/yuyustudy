@@ -708,7 +708,8 @@
     if (m) return m[1];
     /* 后端同域托管前端时（部署到公网就是这样），接口就在当前域名下 */
     if (location.protocol === 'http:' || location.protocol === 'https:') return location.origin;
-    return '';
+    /* 直接双击 index.html（file://）时，接口在本机 8788 */
+    return 'http://127.0.0.1:8788';
   }
   function apiEnabled() { return !!apiBase(); }
 
