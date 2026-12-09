@@ -1,7 +1,6 @@
 name: publish-site
+# 只保留手动触发：仓库内容已经是最终版，再自动解压会把后来的修改盖回去
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 permissions:
   contents: write
