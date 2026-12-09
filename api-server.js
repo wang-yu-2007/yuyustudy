@@ -1,5 +1,5 @@
 /* ==========================================================================
-   鱼鱼优选 · 订单 / 工单服务（零依赖，只用 Node 内置模块）
+   鱼鱼优学 · 订单 / 工单服务（零依赖，只用 Node 内置模块）
    --------------------------------------------------------------------------
    启动：node api-server.js
    默认：http://127.0.0.1:8788
@@ -848,7 +848,7 @@ const server = http.createServer(async (req, res) => {
 
 server.listen(PORT, '0.0.0.0', () => {
   console.log('');
-  console.log('  鱼鱼优选 · 订单服务已启动');
+  console.log('  鱼鱼优学 · 订单服务已启动');
   console.log('  地址：  http://127.0.0.1:' + PORT);
   console.log('  健康检查：http://127.0.0.1:' + PORT + '/api/health');
   console.log('  后台密钥：' + ADMIN_KEY + '（改环境变量 ADMIN_KEY 换掉）');
